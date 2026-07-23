@@ -1,4 +1,4 @@
-# Phoenix Enterprises — Website
+# Sudarshan Enterprises — Website
 
 A simple, static website for a granite business, ready to host on GitHub Pages.
 
@@ -45,22 +45,15 @@ That's it — no build step. Just open `index.html` in a browser to preview.
 - The WhatsApp number used by "Enquire Now" and every product's enquiry link is set once as `WHATSAPP_NUMBER` at the top of `js/script.js` (format: country code + number, no `+` or spaces, e.g. `918123514050`). It's also hardcoded in two places in `index.html` (hero button and the Contact section's "Chat on WhatsApp" link) — update those too if the number changes.
 - Currency symbol is set at the top of `js/script.js`.
 
-Current details: **Phoenix Enterprises**, Jigani, Bengaluru, India · Call/WhatsApp +91 81235 14050 · ananthalakkundi@gmail.com
+Current details: **Sudarshan Enterprises**, Jigani, Bengaluru, India · Call/WhatsApp +91 81235 14050 · ananthalakkundi@gmail.com
 
 ## Hosting on GitHub Pages
 
-1. Create a new GitHub repository (e.g. `granite-website`).
-2. From this folder, initialize git and push:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial granite business website"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<repo-name>.git
-   git push -u origin main
-   ```
-3. On GitHub: go to **Settings → Pages**, set **Source** to `Deploy from a branch`, branch `main`, folder `/ (root)`, then **Save**.
-4. Your site will be live at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
+This repo is connected to `https://github.com/02-Anirudh/Sudarshan_Enterprises`.
+
+1. Push local commits: `git push -u origin master`
+2. On GitHub: go to **Settings → Pages**, set **Source** to `Deploy from a branch`, branch `master`, folder `/ (root)`, then **Save**.
+3. Your site will be live at `https://02-anirudh.github.io/Sudarshan_Enterprises/` within a minute or two.
 
 ## Regenerating placeholder assets (optional)
 
